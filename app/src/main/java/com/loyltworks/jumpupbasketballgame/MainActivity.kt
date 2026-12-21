@@ -21,7 +21,7 @@ class MainActivity : AppCompatActivity() {
             insets
         }
         findViewById<ImageView>(R.id.banner).setImageBitmap(JumpUpBasketball.createBannerBitmap())
-        findViewById<android.view.View>(R.id.play).setOnClickListener { JumpUpBasketball.start(this) }
+            findViewById<android.view.View>(R.id.play).setOnClickListener { JumpUpBasketball.start(this) }
     }
 
     override fun onResume() {
