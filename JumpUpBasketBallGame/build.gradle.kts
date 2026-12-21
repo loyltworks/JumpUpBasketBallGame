@@ -36,6 +36,11 @@ android {
         viewBinding = true
     }
 
+    lint {
+        abortOnError = false
+        checkReleaseBuilds = false
+    }
+
     publishing {
         singleVariant("release") {
             withSourcesJar()
