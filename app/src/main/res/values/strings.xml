@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">JumpUpBasketBallGame</string>
+    <string name="play">Play Jump Up 3D</string>
+    <string name="best_score">Best score: %1$d</string>
+</resources>

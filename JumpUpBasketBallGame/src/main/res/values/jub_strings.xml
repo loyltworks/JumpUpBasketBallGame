@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="jub_title">Jump Up 3D</string>
+    <string name="jub_back">Back</string>
+    <string name="jub_balls">BALLS: %1$d</string>
+    <string name="jub_stage_pill">STG %1$d/%2$d • %3$d/%4$d</string>
+    <string name="jub_score">SCORE: %1$d</string>
+    <string name="jub_best">BEST: %1$d</string>
+    <string name="jub_streak">STREAK: %1$d</string>
+    <string name="jub_streak_fire">STREAK: %1$d 🔥</string>
+    <string name="jub_on_fire">ON FIRE! 🔥 +1</string>
+    <string name="jub_swipe_up">SWIPE UP!</string>
+    <string name="jub_hint_title">Bounce &amp; Swipe Up to Shoot!</string>
+    <string name="jub_hint_subtitle">Swipe up while bouncing to control aim &amp; arc power • Lead the moving hoop &amp; dodge barriers!</string>
+    <string name="jub_start">Start Jumping</string>
+    <string name="jub_swish">SWISH! +%1$d</string>
+    <string name="jub_scored">SCORE! +%1$d</string>
+    <string name="jub_smash">SMASH! 🔥</string>
+    <string name="jub_blocked">BLOCKED!</string>
+    <string name="jub_rim_out">RIM OUT!</string>
+    <string name="jub_missed">MISSED!</string>
+    <string name="jub_stage_clear">STAGE CLEAR!</string>
+    <string name="jub_all_clear">ALL 10 CLEAR!</string>
+    <string name="jub_title_all_clear">All %1$d Stages Clear!</string>
+    <string name="jub_title_stage_clear">Stage %1$d Clear!</string>
+    <string name="jub_title_game_over">Game Over</string>
+    <string name="jub_subtitle_champion">Champion! Completed %1$s</string>
+    <string name="jub_subtitle_next">Next up: %1$s</string>
+    <string name="jub_subtitle_reached">Reached %1$s</string>
+    <string name="jub_new_best">NEW HIGH SCORE! ★</string>
+    <string name="jub_row_score">Score</string>
+    <string name="jub_row_stage">Stage</string>
+    <string name="jub_row_progress">Stage Progress</string>
+    <string name="jub_row_accuracy">Accuracy</string>
+    <string name="jub_row_streak">Best Streak</string>
+    <string name="jub_row_best">Best Score</string>
+    <string name="jub_next_stage">Next Stage</string>
+    <string name="jub_play_again">Play Again</string>
+    <string name="jub_exit">Back to PlayZone</string>
+</resources>
